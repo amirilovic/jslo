@@ -1,0 +1,14 @@
+{
+  "name": "jslo",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "vitest",
+    "typecheck": "pnpm -r typecheck",
+    "jslo": "node packages/cli/dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  }
+}
