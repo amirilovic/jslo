@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { JsloConverter, UnsupportedOperatorError, UnsupportedFunctionError } from '../src/index';
+import { JsConverter, UnsupportedOperatorError, UnsupportedFunctionError } from '../src/index';
 import jsep from 'jsep';
 import arrowPlugin from '@jsep-plugin/arrow';
 
@@ -8,7 +8,7 @@ if (!jsep.plugins || !jsep.plugins.registered || !jsep.plugins.registered.arrow)
   jsep.plugins.register(arrowPlugin);
 }
 
-const converter = new JsloConverter();
+const converter = new JsConverter();
 
 describe('Literal conversions', () => {
   it('should convert number literals', () => {

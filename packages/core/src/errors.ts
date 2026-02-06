@@ -37,3 +37,13 @@ export class UnsupportedFunctionError extends ConversionError {
     this.name = 'UnsupportedFunctionError';
   }
 }
+
+/**
+ * Thrown when encountering invalid JSONLogic during conversion to JavaScript
+ */
+export class InvalidJsonLogicError extends ConversionError {
+  constructor(message: string) {
+    super(`Invalid JSONLogic: ${message}`);
+    this.name = 'InvalidJsonLogicError';
+  }
+}

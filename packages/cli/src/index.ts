@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { JsloParser } from '@jslo/core';
+import { Jslo } from '@jslo/core';
 import { LogicEngine } from 'json-logic-engine';
 
 const VERSION = '1.0.0';
@@ -117,10 +117,10 @@ async function main() {
     }
 
     // Parse expression to JSONLogic
-    const parser = new JsloParser();
+    const jslo = new Jslo();
     let rule: any;
     try {
-      rule = parser.parse(expression);
+      rule = jslo.parse(expression);
     } catch (err) {
       console.error('Error: Failed to parse expression');
       console.error((err as Error).message);
